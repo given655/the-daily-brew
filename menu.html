@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu | The Daily Brew</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="site-header">
+
+    <a class="brand" href="index.html">
+        <span class="brand-mark">D</span>
+        <span>
+            THE DAILY <b>BREW</b>
+            <small>COFFEE · FOOD · MOMENTS</small>
+        </span>
+    </a>
+
+    <button class="nav-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a class="active" href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="#shopping-cart">
+            My Cart <span id="cartCount">0</span>
+        </a>
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- MENU HERO -->
+    <section class="page-hero">
+        <p class="eyebrow">FRESHLY PREPARED</p>
+        <h1>Something delicious awaits.</h1>
+        <p>Discover your next favourite meal or drink.</p>
+    </section>
+
+
+    <!-- MENU SECTION -->
+    <section class="menu-section section-pad">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">OUR MENU</p>
+                <h2>Food & Drinks</h2>
+                <p>Good ingredients. Beautiful flavours.</p>
+            </div>
+        </div>
+
+
+        <!-- BREAKFAST -->
+        <h3 class="menu-category">Breakfast & Light Meals</h3>
+
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=85"
+                     alt="Avocado toast">
+
+                <div class="menu-info">
+                    <h3>Garden Avo Toast</h3>
+                    <p>Fresh avocado, toasted sourdough and herbs.</p>
+                    <strong>$68</strong>
+                    <button type="button" class="button button-gold add-to-cart"
+                            data-name="Garden Avo Toast" data-price="68">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=800&q=85"
+                     alt="Pancakes">
+
+                <div class="menu-info">
+                    <h3>Golden Pancakes</h3>
+                    <p>Fluffy pancakes served with fruit and syrup.</p>
+                    <strong>$65</strong>
+                    <button type="button" class="button button-gold add-to-cart"
+                            data-name="Golden Pancakes" data-price="65">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=85"
+                     alt="Croissant">
+
+                <div class="menu-info">
+                    <h3>Butter Croissant</h3>
+                    <p>Freshly baked, golden and flaky.</p>
+                    <strong>$32</strong>
+                    <button type="button" class="button button-gold add-to-cart"
+                            data-name="Butter Croissant" data-price="32">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- COFFEE -->
+        <h3 class="menu-category">Coffee & Hot Drinks</h3>
+
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=85"
+                     alt="Cappuccino">
+
+                <div class="menu-info">
+                    <h3>Signature Cappuccino</h3>
+                    <p>Rich espresso with smooth steamed milk.</p>
+                    <strong>$35</strong>
+                    <button type="button" class="button button-gold add-to-cart"
+                            data-name="Signature Cappuccino" data-price="35">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85"
+                     alt="Iced coffee">
+
+                <div class="menu-info">
+                    <h3>Iced Coffee</h3>
+                    <p>Chilled coffee served over ice.</p>
+                    <strong>$40</strong>
+                    <button type="button" class="button button-gold add-to-cart"
+                            data-name="Iced Coffee" data-price="40">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=800&q=85"
+                     alt="Tea">
+
+                <div class="menu-info">
+                    <h3>Classic Tea</h3>
+                    <p>A comforting cup of freshly brewed tea.</p>
+                    <strong>$25</strong>
+                    <button type="button" class="button button-gold add-to-cart"
+                            data-name="Classic Tea" data-price="25">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- COLD DRINKS -->
+        <h3 class="menu-category">Cold Drinks</h3>
+
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=800&q=85"
+                     alt="Fresh juice">
+
+                <div class="menu-info">
+                    <h3>Fresh Juice</h3>
+                    <p>A refreshing blend of seasonal fruits.</p>
+                    <strong>$35</strong>
+                    <button type="button" class="button button-gold add-to-cart"
+                            data-name="Fresh Juice" data-price="35">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=85"
+                     alt="Lemonade">
+
+                <div class="menu-info">
+                    <h3>Fresh Lemonade</h3>
+                    <p>Fresh lemon with a refreshing twist.</p>
+                    <strong>$30</strong>
+                    <button type="button" class="button button-gold add-to-cart"
+                            data-name="Fresh Lemonade" data-price="30">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=85"
+                     alt="Fruit smoothie">
+
+                <div class="menu-info">
+                    <h3>Fruit Smoothie</h3>
+                    <p>A delicious seasonal fruit blend.</p>
+                    <strong>$45</strong>
+                    <button type="button" class="button button-gold add-to-cart"
+                            data-name="Fruit Smoothie" data-price="45">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOPPING CART -->
+    <section class="shopping-cart-section section-pad" id="shopping-cart">
+
+        <div class="cart-container">
+
+            <p class="eyebrow">YOUR ORDER</p>
+            <h2>Shopping Cart</h2>
+
+            <p>Review your selected food and drinks below.</p>
+
+            <div id="cartItems">
+
+                <p class="empty-cart">
+                    Your cart is empty. Add something delicious!
+                </p>
+
+            </div>
+
+            <div class="cart-summary">
+
+                <h3>
+                    Total:
+                    <span id="cartTotal">$0.00</span>
+                </h3>
+
+                <button type="button" id="clearCart" class="button button-outline">
+                    Clear Cart
+                </button>
+
+                <button type="button" id="checkoutButton" class="button button-gold" disabled>
+                    Place Order on WhatsApp
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <a class="brand brand-light" href="index.html">
+            <span class="brand-mark">D</span>
+            <span>
+                THE DAILY <b>BREW</b>
+                <small>COFFEE · FOOD · MOMENTS</small>
+            </span>
+        </a>
+
+        <p>Good coffee. Good food. Good company.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>
+            © <span data-year></span>
+            The Daily Brew. All rights reserved.
+        </span>
+
+        <span>BREWED WITH CARE ☕</span>
+    </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a
+    href="https://wa.me/27661317694?text=Hello%20The%20Daily%20Brew!%20I%20would%20like%20to%20make%20an%20enquiry."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with The Daily Brew on WhatsApp"
+    title="Chat with us on WhatsApp"
+>
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 3C8.83 3 3 8.83 3 16c0 2.3.61 4.55 1.77 6.53L3 29l6.65-1.74A12.94 12.94 0 0 0 16 29c7.17 0 13-5.83 13-13S23.17 3 16 3zm0 23.7c-2.03 0-4.02-.55-5.75-1.6l-.41-.24-3.95 1.03 1.05-3.85-.27-.42A10.66 10.66 0 1 1 16 26.7zm5.85-7.99c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.71.16-.21.32-.82 1.04-1 1.25-.18.21-.37.24-.69.08-.32-.16-1.36-.5-2.59-1.59-.96-.85-1.6-1.9-1.79-2.22-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.71-1.71-.98-2.34-.26-.61-.52-.53-.71-.54h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.66s1.14 3.09 1.3 3.3c.16.21 2.24 3.42 5.42 4.8.76.33 1.35.53 1.81.68.76.24 1.46.21 2.01.13.61-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37z"/>
+    </svg>
+</a>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
